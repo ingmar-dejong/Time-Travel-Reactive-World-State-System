@@ -1,4 +1,4 @@
-# Time-Reactive World State System
+# Time-Reactive World State System + dev tools
 
 This repository contains a focused Unreal Engine system for switching, resolving, and persisting world state across multiple time periods.
 
